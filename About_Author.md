@@ -1,4 +1,4 @@
-Author: ��ѳ�� �Ҿê��
+Author: ศรัณย์ พาพรชัย
 My personal quote : No pain no gain
 Don't wait for something outside of yourself to make your dream comes true.
 
